@@ -1,0 +1,5 @@
+# OAuth secrets for upload/youtube_upload.py — never commit
+client_secret*.json
+token.json
+__pycache__/
+.venv/
